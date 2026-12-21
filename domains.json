@@ -3,26 +3,11 @@
   "rules": [
     {
       "domain": [
-        "reyden-x.com",
-        "senko.digital",
-        "fextralife.com",
-        "cub.rip",
-        "eso-hub.com",
-        "mmoui.com",
-        "spotify.com"
       ],
       "domain_suffix": [
-        "reyden-x.com",
-        "senko.digital",
-        "fextralife.com",
-        "cub.rip",
-        "eso-hub.com",
-        "mmoui.com",
-        "spotify.com"
       ],
       "domain_keyword": [
-        "filmix",
-        "gearsofwar"
+        "filmix"
       ]
     }
   ]
